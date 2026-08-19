@@ -1,0 +1,219 @@
+@import url('Asians.jpg');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(5, 15, 35, 0.75), rgba(5, 15, 35, 0.75)),
+                url('Asians.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow-x: hidden;
+}
+
+/* ===========================
+   WELCOME SLIDE OVERLAY
+   =========================== */
+.welcome-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 15, 30, 0.96);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: transform 0.8s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.welcome-overlay.slide-up {
+    transform: translateY(-100%);
+}
+
+.welcome-content {
+    text-align: center;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.welcome-logo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin-bottom: 25px;
+    box-shadow: 0 0 35px rgba(56, 189, 248, 0.3);
+}
+
+.welcome-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.welcome-content p {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.start-btn {
+    padding: 16px 45px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.4);
+    transition: all 0.3s ease;
+}
+
+.start-btn:hover {
+    transform: scale(1.05);
+}
+
+/* ===========================
+   FIXED ALIGNMENT CARD
+   =========================== */
+.container {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 40px 30px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 440px; /* Locks card width to match image 2 */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 3px solid #fff;
+}
+
+.form-header h1 {
+    font-size: 2.2rem;
+    color: #ffffff;
+    margin: 5px 0;
+    font-weight: 600;
+}
+
+.school-year {
+    display: block;
+    color: #38bdf8;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+}
+
+form {
+    width: 100%; /* Ensures the form matches container dimensions */
+}
+
+/* INPUT LAYOUTS */
+.input-box {
+    margin-bottom: 18px;
+    width: 100%;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 14px 16px;
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-box input:focus {
+    border-color: #38bdf8;
+    background: rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+}
+
+.input-box input::placeholder {
+    color: #cfcfcf;
+}
+
+/* Alignment grid for First Name, M.I., Last Name */
+.name-row {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+.name-row .input-box {
+    flex: 2;
+}
+
+.name-row .mi-box {
+    flex: 1; /* Keeps M.I. appropriately sized alongside names */
+}
+
+/* SUBMIT BUTTON */
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: #0284c7;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.submit-btn:hover {
+    background: #0369a1;
+}
+
+/* FOOTER */
+.form-footer {
+    margin-top: 20px;
+}
+
+.admin-link {
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    font-size: 0.88rem;
+}
+
+.admin-link:hover {
+    color: #38bdf8;
+}
+
+@media(max-width: 480px) {
+    .container {
+        width: 90%;
+        padding: 30px 20px;
+    }
+}
